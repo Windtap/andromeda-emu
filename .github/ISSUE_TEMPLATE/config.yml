@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: AndromedaCore (core runtime)
+    url: https://github.com/Windtap/AndromedaCore
+    about: Issues about QEMU/core runtime belong in AndromedaCore.
